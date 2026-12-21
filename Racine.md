@@ -1,7 +1,3 @@
-![lien vers toto](/arbre/rang2)
-
-[lien vers toto](/arbre/rang2)
-
 # Recensement Bubry - quartier Saint Yves 1886
 * Joseph Le Gourriérec - 33 ans boulanger, chef
 * Marie Françoise Jouan - 28 ans, cabarétière, sa femme
